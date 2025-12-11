@@ -1,0 +1,9 @@
+China country
+USA country
+Australia country
+Brazil country
+India country
+Neodymium material
+NdFeB_Magnet component
+EV_Industry industry
+Electric_Car product

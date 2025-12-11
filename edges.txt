@@ -1,0 +1,8 @@
+China Neodymium
+USA Neodymium
+Australia Neodymium
+Brazil Neodymium
+India Neodymium
+Neodymium NdFeB_Magnet
+NdFeB_Magnet EV_Industry
+EV_Industry Electric_Car

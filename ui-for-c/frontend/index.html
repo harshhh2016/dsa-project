@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supply Chain Cascade Simulator</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Load D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+<h1>Supply Chain Cascade Simulator</h1>
+
+<label>Scenario:</label>
+<select id="scenario">
+    <option value="Normal">Normal</option>
+    <option value="HighDemand">High Demand</option>
+    <option value="Crisis">Crisis</option>
+</select>
+
+<br><br>
+
+<label>Failed Countries (comma separated):</label>
+<input id="failedNodes" type="text" placeholder="USA, China">
+
+<br><br>
+
+<label>Production JSON:</label>
+<textarea id="prodJson">{ "USA": 100, "India": 50 }</textarea>
+
+<br><br>
+
+<button id="runBtn">Run Simulation</button>
+
+<h2>Output</h2>
+<pre id="output"></pre>
+
+<h2>Graph Visualization</h2>
+<div id="graph"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
